@@ -1,0 +1,456 @@
+--------- beginning of main
+09-13 19:57:36.495  7134  7134 I libc    : SetHeapTaggingLevel: tag level set to 0
+09-13 19:57:36.507  7134  7134 I m.ali.pro:blac: Late-enabling -Xcheck:jni
+09-13 19:57:36.560  7134  7134 I m.ali.pro:blac: Using CollectorTypeCC GC.
+09-13 19:57:36.582  7134  7134 D ProcessState: Binder ioctl to enable oneway spam detection failed: Invalid argument
+09-13 19:57:36.588  7134  7134 I MessageMonitor: Load libmiui_runtime
+09-13 19:57:36.614  7134  7134 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10415; state: DISABLED
+09-13 19:57:36.638  7134  7134 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.test.base.jar
+09-13 19:57:36.643  7134  7134 D nativeloader: Configuring clns-4 for other apk /data/app/~~Iuy0sDYUWWDFbUaarWvXig==/com.ali.pro-Hfg8rrkAaCxR4T_H7lINeA==/base.apk. target_sdk_version=28, uses_libraries=, library_path=/data/app/~~Iuy0sDYUWWDFbUaarWvXig==/com.ali.pro-Hfg8rrkAaCxR4T_H7lINeA==/lib/arm64:/data/app/~~Iuy0sDYUWWDFbUaarWvXig==/com.ali.pro-Hfg8rrkAaCxR4T_H7lINeA==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.ali.pro
+09-13 19:57:36.643  7134  7134 D nativeloader: Extending system_exposed_libraries: libcamera_algoup_jni.xiaomi.so:libcamera_mianode_jni.xiaomi.so:libvraudio_client.qti.so:libbinauralrenderer_wrapper.qti.so:libhoaeffects.qti.so:libQOC.qti.so:libupdateprof.qti.so:libthermalclient.qti.so:libQOC.qti.so:libdiag_system.qti.so:libqape.qti.so:libqesdk_ndk_platform.qti.so:liblistenjni.qti.so
+09-13 19:57:36.660  7134  7134 I Perf    : Connecting to perf service.
+09-13 19:57:36.667  7134  7134 V GraphicsEnvironment: ANGLE Developer option for 'com.ali.pro' set to: 'default'
+09-13 19:57:36.668  7134  7134 V GraphicsEnvironment: Updatable production driver is not supported on the device.
+--------- beginning of system
+09-13 19:57:36.675  7134  7134 I ForceDarkHelperStubImpl: initialize for com.ali.pro , ForceDarkOrigin
+09-13 19:57:36.677  7134  7134 D nativeloader: Load libforcedarkimpl.so using system ns (caller=/system/framework/miui-framework.jar): ok
+09-13 19:57:36.677  7134  7134 D OpenGLRenderer: JNI_OnLoad success
+09-13 19:57:36.677  7134  7134 I MiuiForceDarkConfig: setConfig density:2.156250, mainRule:0, secondaryRule:0, tertiaryRule:0
+09-13 19:57:36.681  7134  7134 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: true
+09-13 19:57:36.688  7134  7134 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: true
+09-13 19:57:36.750  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.IPowerManagerProxy@ef6f90f
+09-13 19:57:36.756  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.IAlarmManagerProxy@bff2788
+09-13 19:57:36.762  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.IMediaRouterServiceProxy@ba240a3
+09-13 19:57:36.769  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.IContextHubServiceProxy@d04d5cc
+09-13 19:57:36.771  7134  7134 D HookManager: hook error: top.niunaijun.blackbox.fake.service.IContextHubServiceProxy@d04d5cc
+09-13 19:57:36.771  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.IAppWidgetManagerProxy@d0d211b
+09-13 19:57:36.775  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.context.ContentServiceStub@6161264
+09-13 19:57:36.781  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.INetworkManagementServiceProxy@2fd18c9
+09-13 19:57:36.785  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.IWifiManagerProxy@c5b06da
+09-13 19:57:36.796  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.IDisplayManagerProxy@66288e7
+09-13 19:57:36.804  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.IPhoneSubInfoProxy@5cff47e
+09-13 19:57:36.809  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.delegate.AppInstrumentation@c1e8cf5
+09-13 19:57:36.814  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.IActivityTaskManagerProxy@bc2bd18
+09-13 19:57:36.833  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.IDevicePolicyManagerProxy@e53cccf
+09-13 19:57:36.856  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.libcore.OsStub@c6b9c48
+09-13 19:57:36.867  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.IWifiScannerProxy@50686c7
+09-13 19:57:36.869  7134  7134 D HookManager: hook error: top.niunaijun.blackbox.fake.service.IWifiScannerProxy@50686c7
+09-13 19:57:36.869  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.IActivityManagerProxy@5c234f4
+09-13 19:57:36.894  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.WebViewProxy@549d519
+09-13 19:57:36.898  7134  7134 D WebViewProxy: Applied WebView suffix=blackbox_u10415_p7134
+09-13 19:57:36.898  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.IAccountManagerProxy@9d80e51
+09-13 19:57:36.909  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.ITelephonyRegistryProxy@61dc842
+09-13 19:57:36.919  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.IConnectivityManagerProxy@a97deaf
+09-13 19:57:36.929  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.IAccessibilityManagerProxy@b8adea8
+09-13 19:57:36.936  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.IActivityClientProxy@f5c3443
+09-13 19:57:36.948  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.IPackageManagerProxy@34b214a
+09-13 19:57:36.962  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.INotificationManagerProxy@5785597
+09-13 19:57:36.970  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.IStorageStatsManagerProxy@eae8fa2
+09-13 19:57:36.976  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.IPermissionManagerProxy@8a608f
+09-13 19:57:36.983  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.IJobServiceProxy@8bad108
+09-13 19:57:36.987  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.IVpnManagerProxy@b00a5dd
+09-13 19:57:36.999  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.ITelephonyManagerProxy@a75449e
+09-13 19:57:37.011  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.ISystemUpdateProxy@846609b
+09-13 19:57:37.013  7134  7134 D HookManager: hook error: top.niunaijun.blackbox.fake.service.ISystemUpdateProxy@846609b
+09-13 19:57:37.013  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.IDeviceIdentifiersPolicyProxy@b674976
+09-13 19:57:37.020  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.IAutofillManagerProxy@7264813
+09-13 19:57:37.025  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.IShortcutManagerProxy@34a114e
+09-13 19:57:37.029  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.HCallbackProxy@73ca68b
+09-13 19:57:37.031  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.IMediaSessionManagerProxy@112fc26
+09-13 19:57:37.036  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.ILocationManagerProxy@c015c03
+09-13 19:57:37.043  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.ILauncherAppsProxy@ac15bac
+09-13 19:57:37.047  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.IGraphicsStatsProxy@ab1cef1
+09-13 19:57:37.049  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.IUserManagerProxy@ccdae62
+09-13 19:57:37.053  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.IAppOpsManagerProxy@55ab44f
+09-13 19:57:37.062  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.IPersistentDataBlockServiceProxy@b438586
+09-13 19:57:37.065  7134  7134 D HookManager: hook error: top.niunaijun.blackbox.fake.service.IPersistentDataBlockServiceProxy@b438586
+09-13 19:57:37.065  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.WebViewFactoryProxy@63df79d
+09-13 19:57:37.079  7134  7134 W WebViewFactoryProxy: probeWebViewFactoryProvider: reflection failed
+09-13 19:57:37.079  7134  7134 W WebViewFactoryProxy: java.lang.reflect.InvocationTargetException
+09-13 19:57:37.079  7134  7134 W WebViewFactoryProxy: 	at java.lang.reflect.Method.invoke(Native Method)
+09-13 19:57:37.079  7134  7134 W WebViewFactoryProxy: 	at top.niunaijun.blackbox.fake.service.WebViewFactoryProxy.probeWebViewFactoryProvider(WebViewFactoryProxy.java:53)
+09-13 19:57:37.079  7134  7134 W WebViewFactoryProxy: 	at top.niunaijun.blackbox.fake.service.WebViewFactoryProxy.inject(WebViewFactoryProxy.java:27)
+09-13 19:57:37.079  7134  7134 W WebViewFactoryProxy: 	at top.niunaijun.blackbox.fake.hook.ClassInvocationStub.injectHook(ClassInvocationStub.java:55)
+09-13 19:57:37.079  7134  7134 W WebViewFactoryProxy: 	at top.niunaijun.blackbox.fake.hook.HookManager.injectAll(HookManager.java:201)
+09-13 19:57:37.079  7134  7134 W WebViewFactoryProxy: 	at top.niunaijun.blackbox.fake.hook.HookManager.init(HookManager.java:172)
+09-13 19:57:37.079  7134  7134 W WebViewFactoryProxy: 	at top.niunaijun.blackbox.BlackBoxCore.doAttachBaseContext(BlackBoxCore.java:203)
+09-13 19:57:37.079  7134  7134 W WebViewFactoryProxy: 	at com.ali.pro.app.App.attachBaseContext(App.java:22)
+09-13 19:57:37.079  7134  7134 W WebViewFactoryProxy: 	at android.app.Application.attach(Application.java:333)
+09-13 19:57:37.079  7134  7134 W WebViewFactoryProxy: 	at android.app.Instrumentation.newApplication(Instrumentation.java:1179)
+09-13 19:57:37.079  7134  7134 W WebViewFactoryProxy: 	at android.app.LoadedApk.makeApplication(LoadedApk.java:1369)
+09-13 19:57:37.079  7134  7134 W WebViewFactoryProxy: 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:7063)
+09-13 19:57:37.079  7134  7134 W WebViewFactoryProxy: 	at android.app.ActivityThread.access$1600(ActivityThread.java:271)
+09-13 19:57:37.079  7134  7134 W WebViewFactoryProxy: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2134)
+09-13 19:57:37.079  7134  7134 W WebViewFactoryProxy: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+09-13 19:57:37.079  7134  7134 W WebViewFactoryProxy: 	at android.os.Looper.loopOnce(Looper.java:210)
+09-13 19:57:37.079  7134  7134 W WebViewFactoryProxy: 	at android.os.Looper.loop(Looper.java:299)
+09-13 19:57:37.079  7134  7134 W WebViewFactoryProxy: 	at android.app.ActivityThread.main(ActivityThread.java:8319)
+09-13 19:57:37.079  7134  7134 W WebViewFactoryProxy: 	at java.lang.reflect.Method.invoke(Native Method)
+09-13 19:57:37.079  7134  7134 W WebViewFactoryProxy: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:556)
+09-13 19:57:37.079  7134  7134 W WebViewFactoryProxy: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1038)
+09-13 19:57:37.079  7134  7134 W WebViewFactoryProxy: Caused by: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.pm.PackageManager android.app.Application.getPackageManager()' on a null object reference
+09-13 19:57:37.079  7134  7134 W WebViewFactoryProxy: 	at android.webkit.WebViewFactory.isWebViewSupported(WebViewFactory.java:206)
+09-13 19:57:37.079  7134  7134 W WebViewFactoryProxy: 	at android.webkit.WebViewFactory.getProvider(WebViewFactory.java:336)
+09-13 19:57:37.079  7134  7134 W WebViewFactoryProxy: 	... 21 more
+09-13 19:57:37.079  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.context.RestrictionsManagerStub@a5485e0
+09-13 19:57:37.082  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.IVibratorServiceProxy@b557d55
+09-13 19:57:37.085  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.IWindowManagerProxy@5be5c36
+09-13 19:57:37.099  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.IStorageManagerProxy@c78b209
+09-13 19:57:37.106  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.IFingerprintManagerProxy@3288b1a
+09-13 19:57:37.108  7134  7134 D HookManager: hook: top.niunaijun.blackbox.fake.service.IWebViewUpdateServiceProxy@2c1564b
+09-13 19:57:37.110  7134  7134 D IWebViewUpdateServiceProxy: Safe IWebViewUpdateService proxy created: $Proxy100
+09-13 19:57:37.230  7134  7134 D Settings: loaded Package: com.pubg.krmobile
+09-13 19:57:37.432  7134  7134 D Settings: loaded Package: com.twitter.android
+09-13 19:57:37.443  7134  7134 D BroadcastManager: register: com.twitter.android, size: 19
+09-13 19:57:37.465  7134  7134 D BroadcastManager: register: com.pubg.krmobile, size: 17
+09-13 19:57:37.614  7134  7134 D ActivityThread: Loading provider com.ali.pro.blackbox.SystemCallProvider: top.niunaijun.blackbox.core.system.SystemCallProvider
+09-13 19:57:37.615  7134  7134 D SystemCallProvider: call: VM, Bundle[{_B_|_server_name_=package_manager}]
+09-13 19:57:37.616  7134  7134 D BlackBoxCore: getService: package_manager, top.niunaijun.blackbox.core.system.pm.BPackageManagerService@3160b11
+09-13 19:57:37.622  7134  7149 D SystemCallProvider: call: VM, Bundle[mParcelledData.dataSize=88]
+09-13 19:57:37.623  7107  7107 D BlackBoxCore: getService: activity_manager, android.os.BinderProxy@d12910e
+09-13 19:57:37.625  7134  7149 D SystemCallProvider: call: VM, Bundle[mParcelledData.dataSize=76]
+09-13 19:57:37.626  7107  7107 D BlackBoxCore: getService: job_manager, android.os.BinderProxy@7ee372f
+09-13 19:57:37.627  7134  7149 D SystemCallProvider: call: VM, Bundle[mParcelledData.dataSize=84]
+09-13 19:57:37.628  7107  7107 D BlackBoxCore: getService: package_manager, android.os.BinderProxy@298013c
+09-13 19:57:37.629  7134  7149 D SystemCallProvider: call: VM, Bundle[mParcelledData.dataSize=84]
+09-13 19:57:37.630  7107  7107 D BlackBoxCore: getService: storage_manager, android.os.BinderProxy@b80fec5
+09-13 19:57:37.630  7134  7149 D SystemCallProvider: call: VM, Bundle[mParcelledData.dataSize=80]
+09-13 19:57:37.632  7107  7107 D BlackBoxCore: getService: user_manager, android.os.BinderProxy@4eab01a
+09-13 19:57:37.633  7134  7149 D SystemCallProvider: call: VM, Bundle[mParcelledData.dataSize=84]
+09-13 19:57:37.634  7107  7107 D BlackBoxCore: getService: xposed_manager, android.os.BinderProxy@7b1174b
+09-13 19:57:37.635  7134  7149 D SystemCallProvider: call: VM, Bundle[mParcelledData.dataSize=84]
+09-13 19:57:37.636  7107  7107 D BlackBoxCore: getService: account_manager, android.os.BinderProxy@a81f528
+09-13 19:57:37.637  7134  7149 D SystemCallProvider: call: VM, Bundle[mParcelledData.dataSize=88]
+09-13 19:57:37.639  7107  7107 D BlackBoxCore: getService: location_manager, android.os.BinderProxy@6f7c241
+09-13 19:57:37.641  7134  7149 D SystemCallProvider: call: VM, Bundle[mParcelledData.dataSize=96]
+09-13 19:57:37.642  7107  7107 D BlackBoxCore: getService: notification_manager, android.os.BinderProxy@3f3b3e6
+09-13 19:57:37.646  7134  7134 W Looper  : PerfMonitor longMsg : seq=3 plan=19:57:36.611 late=1ms wall=1025ms running=794ms runnable=56ms io=81ms h=android.app.ActivityThread$H w=110 procState=-1
+09-13 19:57:37.648  7107  7157 D nativeloader: Load /data/app/~~Iuy0sDYUWWDFbUaarWvXig==/com.ali.pro-Hfg8rrkAaCxR4T_H7lINeA==/lib/arm64/libpandapro.so using class loader ns clns-4 (caller=/data/app/~~Iuy0sDYUWWDFbUaarWvXig==/com.ali.pro-Hfg8rrkAaCxR4T_H7lINeA==/base.apk!classes2.dex): ok
+09-13 19:57:37.649  7134  7156 D nativeloader: Load /data/app/~~Iuy0sDYUWWDFbUaarWvXig==/com.ali.pro-Hfg8rrkAaCxR4T_H7lINeA==/lib/arm64/libpandapro.so using class loader ns clns-4 (caller=/data/app/~~Iuy0sDYUWWDFbUaarWvXig==/com.ali.pro-Hfg8rrkAaCxR4T_H7lINeA==/base.apk!classes2.dex): ok
+09-13 19:57:37.655  7107  7107 W Looper  : PerfMonitor longMsg : seq=3 plan=19:57:36.203 late=2ms wall=1440ms running=159ms runnable=30ms io=37ms h=android.app.ActivityThread$H w=110 procState=-1
+09-13 19:57:37.681  7107  7107 D AppCompatDelegate: Checking for metadata for AppLocalesMetadataHolderService : Service not found
+09-13 19:57:37.726  7107  7107 D ViewScrollStubImpl: the value of mScrollFrictionRes is: 0.015
+09-13 19:57:37.765  7107  7107 D MiuiMultiWindowUtils: freeform resolution args raw data:{  "zizhan":{    "freeform_args": {      "inner":{        "vertical_portrait":{"aspect_ratio":0.626, "original_ratio":0.5643,"original_scale":0.74,"top_margin":0.168,"left_margin":0.484},        "horizontal_portrait":{"aspect_ratio":0.626, "original_ratio":0.5643,"original_scale":0.74,"top_margin":0.1222,"left_margin":0.59745},        "vertical_landscape":{"aspect_ratio":1.6, "original_ratio":1,"original_scale":0.604,"top_margin":0.2596,"left_margin":0.2624},        "horizontal_landscape":{"aspect_ratio":1.6, "original_ratio":1,"original_scale":0.604,"top_margin":0.213,"left_margin":0.3758}      },      "outer":{        "vertical_portrait":{"aspect_ratio":0.626, "original_ratio":1,"original_scale":0.74,"top_margin":0.0753,"left_margin":-1},        "horizontal_portrait":{"aspect_ratio":0.626, "original_ratio":1,"original_scale":0.5756,"top_margin":-1,"left_margin":0.0753},        "vertical_landscape":{"aspect_ratio":1.6, "original_ratio":0.6847,"original_scale":0.587,"top_margin":0.0753,"left_margin":-1},        "horizontal_landscape":{"aspect_ratio":1.6, "original_ratio":0.6847,"original_scale":0.587,"top_margin":-1,"left_margin":0.0753}}    },    "mini_freeform_args":{      "inner":{        "vertical_portrait":{"aspect_ratio":0.626, "original_ratio":0.147},        "horizontal_portrait":{"aspect_ratio":0.626, "original_ratio":0.147},        "vertical_landscape":{"aspect_ratio":1.6, "original_ratio":0.165},        "horizontal_landscape":{"aspect_ratio":1.6, "original_ratio":0.165}      },      "outer":{        "vertical_portrait":{"aspect_ratio":0.626, "original_ratio":0.26},        "horizontal_portrait":{"aspect_ratio":0.626, "original_ratio":0.26},        "vertical_landscape":{"aspect_ratio":1.6, "original_ratio":0.293},        "horizontal_landscape":{"aspect_ratio":1.6, "original_ratio":0.293}}    }  },  "wide_default":{    "freeform_args": {        "vertical_portrait":{"aspect_ratio":0.625, "original_ratio":0.58,"original_scale":0.7574,"top_margin":0.125,"left_margin":-1},        "horizontal_portrait":{"aspect_ratio":0.625, "original_ratio":0.58,"original_scale":0.7574,"top_margin":-1,"left_margin":0.0714},        "vertical_landscape":{"aspect_ratio":1.6, "original_ratio":1,"original_scale":0.5153,"top_margin":0.125,"left_margin":-1},        "horizontal_landscape":{"aspect_ratio":1.6, "original_ratio":1,"original_scale":0.5153,"top_margin":-1,"left_margin":0.0714}    },    "mini_freeform_args":{        "vertical_portrait":{"aspect_ratio":0.5625, "original_ratio":0.144},        "horizontal_portrait":{"aspect_ratio":0.5625, "original_ratio":0.144},        "vertical_landscape":{"aspect_ratio":-1, "original_ratio":0.144},        "horizontal_landscape":{"aspect_ratio":-1, "original_ratio":0.144}    }  },  "narrow_default": {    "freeform_args": {        "vertical_portrait":{"aspect_ratio":0.5625, "original_ratio":1,"original_scale":0.7182,"top_margin":0.142,"left_margin":-1},        "horizontal_portrait":{"aspect_ratio":0.8, "original_ratio":1,"original_scale":0.7182,"top_margin":-1,"left_margin":0.05},        "vertical_landscape":{"aspect_ratio":1.6, "original_ratio":0.6545,"original_scale":0.4473,"top_margin":0.142,"left_margin":-1},        "horizontal_landscape":{"aspect_ratio":1.6, "original_ratio":0.6545,"original_scale":0.4473,"top_margin":-1,"left_margin":0.05}    },    "mini_freeform_args":{        "vertical_portrait":{"aspect_ratio":0.5625, "original_ratio":0.3},        "horizontal_portrait":{"aspect_ratio":0.5625, "original_ratio":0.3},        "vertical_landscape":{"aspect_ratio":1.7778, "original_ratio":0.3},        "horizontal_landscape":{"aspect_ratio":1.7778, "original_ratio":0.3}    }  },  "regular_default": {    "freeform_args": {      "vertical_portrait":{"aspect_ratio":0.625, "original_ratio":1,"original_scale":0.7,"top_margin":0.109,"left_margin":-1},      "horizontal_portrait":{"aspect_ratio":0.6667, "original_ratio":1,"original_scale":0.6102,"top_margin":-1,"left_margin":0.026},      "vertical_landscape":{"aspect_ratio
+09-13 19:57:37.792  7107  7107 W System.err: org.json.JSONException: No value for surya
+09-13 19:57:37.798  7107  7107 W System.err: 	at org.json.JSONObject.get(JSONObject.java:398)
+09-13 19:57:37.798  7107  7107 W System.err: 	at org.json.JSONObject.getJSONObject(JSONObject.java:618)
+09-13 19:57:37.799  7107  7107 W System.err: 	at android.util.MiuiMultiWindowUtils.initFreeFormResolutionArgsOfDevice(MiuiMultiWindowUtils.java:1433)
+09-13 19:57:37.799  7107  7107 W System.err: 	at android.util.MiuiMultiWindowUtils.initFreeFormResolutionArgs(MiuiMultiWindowUtils.java:1427)
+09-13 19:57:37.799  7107  7107 W System.err: 	at android.util.MiuiMultiWindowUtils.<clinit>(MiuiMultiWindowUtils.java:209)
+09-13 19:57:37.799  7107  7107 W System.err: 	at com.android.internal.policy.DecorViewMultiWinStubImpl.<init>(DecorViewMultiWinStubImpl.java:19)
+09-13 19:57:37.799  7107  7107 W System.err: 	at com.android.internal.policy.DecorViewMultiWinStubImpl$Provider$SINGLETON.<clinit>(DecorViewMultiWinStubImpl$Provider.java:21)
+09-13 19:57:37.799  7107  7107 W System.err: 	at com.android.internal.policy.DecorViewMultiWinStubImpl$Provider.provideSingleton(DecorViewMultiWinStubImpl$Provider.java:10)
+09-13 19:57:37.800  7107  7107 W System.err: 	at com.android.internal.policy.DecorViewMultiWinStubImpl$Provider.provideSingleton(DecorViewMultiWinStubImpl$Provider.java:8)
+09-13 19:57:37.800  7107  7107 W System.err: 	at com.miui.base.MiuiStubRegistry.get(MiuiStubRegistry.java:129)
+09-13 19:57:37.800  7107  7107 W System.err: 	at com.miui.base.MiuiStubRegistry.get(MiuiStubRegistry.java:123)
+09-13 19:57:37.800  7107  7107 W System.err: 	at com.miui.base.MiuiStubUtil.getInstance(MiuiStubUtil.java:46)
+09-13 19:57:37.800  7107  7107 W System.err: 	at com.miui.base.MiuiStubUtil.getImpl(MiuiStubUtil.java:30)
+09-13 19:57:37.800  7107  7107 W System.err: 	at com.android.internal.policy.DecorViewMultiWinStub$SingletonHolder.<clinit>(DecorViewMultiWinStub.java:11)
+09-13 19:57:37.800  7107  7107 W System.err: 	at com.android.internal.policy.DecorViewMultiWinStub.newInstance(DecorViewMultiWinStub.java:16)
+09-13 19:57:37.801  7107  7107 W System.err: 	at com.android.internal.policy.DecorView.<init>(DecorView.java:335)
+09-13 19:57:37.801  7107  7107 W System.err: 	at com.android.internal.policy.PhoneWindow.generateDecor(PhoneWindow.java:2380)
+09-13 19:57:37.801  7107  7107 W System.err: 	at com.android.internal.policy.PhoneWindow.installDecor(PhoneWindow.java:2760)
+09-13 19:57:37.801  7107  7107 W System.err: 	at com.android.internal.policy.PhoneWindow.getDecorView(PhoneWindow.java:2140)
+09-13 19:57:37.801  7107  7107 W System.err: 	at com.ali.pro.utils.ActivityCompat.setNavBar(ActivityCompat.java:81)
+09-13 19:57:37.801  7107  7107 W System.err: 	at com.ali.pro.utils.ActivityCompat.onCreate(ActivityCompat.java:71)
+09-13 19:57:37.801  7107  7107 W System.err: 	at com.ali.pro.activity.SplashActivity.onCreate(SplashActivity.java:39)
+09-13 19:57:37.801  7107  7107 W System.err: 	at android.app.Activity.performCreate(Activity.java:8163)
+09-13 19:57:37.801  7107  7107 W System.err: 	at android.app.Activity.performCreate(Activity.java:8130)
+09-13 19:57:37.802  7107  7107 W System.err: 	at android.app.Instrumentation.callActivityOnCreate(Instrumentation.java:1330)
+09-13 19:57:37.802  7107  7107 W System.err: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:3744)
+09-13 19:57:37.802  7107  7107 W System.err: 	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:3938)
+09-13 19:57:37.802  7107  7107 W System.err: 	at android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:103)
+09-13 19:57:37.802  7107  7107 W System.err: 	at android.app.servertransaction.TransactionExecutor.executeCallbacks(TransactionExecutor.java:135)
+09-13 19:57:37.802  7107  7107 W System.err: 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:95)
+09-13 19:57:37.802  7107  7107 W System.err: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2291)
+09-13 19:57:37.803  7107  7107 W System.err: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+09-13 19:57:37.803  7107  7107 W System.err: 	at android.os.Looper.loopOnce(Looper.java:210)
+09-13 19:57:37.803  7107  7107 W System.err: 	at android.os.Looper.loop(Looper.java:299)
+09-13 19:57:37.803  7107  7107 W System.err: 	at android.app.ActivityThread.main(ActivityThread.java:8319)
+09-13 19:57:37.803  7107  7107 W System.err: 	at java.lang.reflect.Method.invoke(Native Method)
+09-13 19:57:37.803  7107  7107 W System.err: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:556)
+09-13 19:57:37.803  7107  7107 W System.err: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1038)
+09-13 19:57:37.804  7107  7107 D IS_CTS_MODE: false
+09-13 19:57:37.804  7107  7107 D MULTI_WINDOW_SWITCH_ENABLED: false
+09-13 19:57:37.805  7107  7107 D IS_CTS_MODE: false
+09-13 19:57:37.805  7107  7107 D MULTI_WINDOW_SWITCH_ENABLED: false
+09-13 19:57:37.805  7107  7107 D IS_CTS_MODE: false
+09-13 19:57:37.805  7107  7107 D MULTI_WINDOW_SWITCH_ENABLED: false
+09-13 19:57:37.816  7107  7107 D DecorView[]: getWindowModeFromSystem  windowmode is 1
+09-13 19:57:38.005  7107  7107 I System.out: Aplikasi com.guoshi.httpcanary.premium tidak terdeteksi.
+09-13 19:57:38.006  7107  7107 I System.out: Aplikasi com.guoshi.httpcanary tidak terdeteksi.
+09-13 19:57:38.006  7107  7107 I System.out: Aplikasi com.sniffer tidak terdeteksi.
+09-13 19:57:38.007  7107  7107 I System.out: Aplikasi com.httpcanary.pro tidak terdeteksi.
+09-13 19:57:38.008  7107  7107 I System.out: Aplikasi com.httpcanary.* tidak terdeteksi.
+09-13 19:57:38.008  7107  7107 I System.out: Aplikasi com.*.httpcanary tidak terdeteksi.
+09-13 19:57:38.009  7107  7107 W Glide   : Failed to find GeneratedAppGlideModule. You should include an annotationProcessor compile dependency on com.github.bumptech.glide:compiler in your application and a @GlideModule annotated AppGlideModule implementation or LibraryGlideModules will be silently ignored
+09-13 19:57:38.092  7107  7107 D DecorView[]: getWindowModeFromSystem  windowmode is 1
+09-13 19:57:38.092  7107  7107 D DecorView[]: updateDecorCaptionStatus displayWindowDecor is false
+09-13 19:57:38.105  7107  7107 W Looper  : PerfMonitor looperActivity : package=com.ali.pro/.activity.SplashActivity time=450ms latency=1440ms running=328ms  procState=-1  historyMsgCount=3 (msgIndex=1 wall=450ms seq=4 running=328ms runnable=25ms io=45ms late=1440ms h=android.app.ActivityThread$H w=159) (msgIndex=2 wall=450ms seq=4 running=328ms runnable=25ms io=45ms late=1440ms h=android.app.ActivityThread$H w=159) (msgIndex=3 wall=1440ms seq=3 running=159ms runnable=30ms io=37ms h=android.app.ActivityThread$H w=110)
+09-13 19:57:38.106  7107  7107 W Looper  : PerfMonitor looperActivity : package=com.ali.pro/.activity.SplashActivity time=1ms latency=1889ms running=0ms  procState=-1  historyMsgCount=4 (msgIndex=1 wall=450ms seq=4 running=328ms runnable=25ms io=45ms h=android.app.ActivityThread$H w=159) (msgIndex=2 wall=450ms seq=4 running=328ms runnable=25ms io=45ms h=android.app.ActivityThread$H w=159) (msgIndex=3 wall=1440ms seq=3 running=159ms runnable=30ms io=37ms h=android.app.ActivityThread$H w=110) (msgIndex=4 wall=450ms seq=4 running=328ms runnable=25ms io=45ms h=android.app.ActivityThread$H w=159)
+09-13 19:57:38.110  7107  7107 D LogSender: [LogSenderService] onCreate()
+09-13 19:57:38.113  7107  7107 D CompatibilityChangeReporter: Compat change id reported: 160794467; UID 10415; state: DISABLED
+09-13 19:57:38.118  7107  7107 D LogSender: onStartCommand Intent { act=ide.logsender.service.start cmp=com.ali.pro/com.itsaky.androidide.logsender.LogSenderService } 0 1
+09-13 19:57:38.118  7107  7107 I LogSender: Starting log sender service...
+09-13 19:57:38.122  7107  7107 I LogSender: Binding to log receiver
+09-13 19:57:38.122  7107  7107 D LogSender: Bind to AndroidIDE: true
+09-13 19:57:38.186  7107  7158 I AdrenoGLES-0: QUALCOMM build                   : 820d4a4028, I5580630f49
+09-13 19:57:38.186  7107  7158 I AdrenoGLES-0: Build Date                       : 11/04/21
+09-13 19:57:38.186  7107  7158 I AdrenoGLES-0: OpenGL ES Shader Compiler Version: EV031.32.02.16
+09-13 19:57:38.186  7107  7158 I AdrenoGLES-0: Local Branch                     : 
+09-13 19:57:38.186  7107  7158 I AdrenoGLES-0: Remote Branch                    : 
+09-13 19:57:38.186  7107  7158 I AdrenoGLES-0: Remote Branch                    : 
+09-13 19:57:38.186  7107  7158 I AdrenoGLES-0: Reconstruct Branch               : 
+09-13 19:57:38.186  7107  7158 I AdrenoGLES-0: Build Config                     : S P 10.0.7 AArch64
+09-13 19:57:38.186  7107  7158 I AdrenoGLES-0: Driver Path                      : /vendor/lib64/egl/libGLESv2_adreno.so
+09-13 19:57:38.195  7107  7158 I AdrenoGLES-0: PFP: 0x016ee190, ME: 0x00000000
+09-13 19:57:38.239  7107  7158 D hw-ProcessState: Binder ioctl to enable oneway spam detection failed: Invalid argument
+09-13 19:57:38.347  7107  7158 E com.ali.pro: open libmigui.so failed! dlopen - dlopen failed: library "libmigui.so" not found
+09-13 19:57:38.387  7107  7107 D DecorView[]: onWindowFocusChanged hasWindowFocus true
+09-13 19:57:38.403  7107  7107 D DecorView[]: getWindowModeFromSystem  windowmode is 1
+09-13 19:57:38.403  7107  7107 D DecorView[]: updateDecorCaptionStatus displayWindowDecor is false
+09-13 19:57:38.588  7107  7107 I LogSender: Connecting to log receiver
+09-13 19:57:40.576  7107  7107 D IS_CTS_MODE: false
+09-13 19:57:40.576  7107  7107 D MULTI_WINDOW_SWITCH_ENABLED: false
+09-13 19:57:40.578  7107  7107 D DecorView[]: getWindowModeFromSystem  windowmode is 1
+09-13 19:57:40.745  7107  7107 D DecorView[]: onWindowFocusChanged hasWindowFocus false
+09-13 19:57:40.760  7107  7107 D nativeloader: Load /data/app/~~Iuy0sDYUWWDFbUaarWvXig==/com.ali.pro-Hfg8rrkAaCxR4T_H7lINeA==/lib/arm64/libclient.so using class loader ns clns-4 (caller=/data/app/~~Iuy0sDYUWWDFbUaarWvXig==/com.ali.pro-Hfg8rrkAaCxR4T_H7lINeA==/base.apk): ok
+09-13 19:57:40.769  7107  7107 D IS_CTS_MODE: false
+09-13 19:57:40.769  7107  7107 D MULTI_WINDOW_SWITCH_ENABLED: false
+09-13 19:57:40.770  7107  7107 D DecorView[]: getWindowModeFromSystem  windowmode is 1
+09-13 19:57:40.791  7107  7107 D CompatibilityChangeReporter: Compat change id reported: 171228096; UID 10415; state: ENABLED
+09-13 19:57:41.157  7107  7107 D DecorView[]: getWindowModeFromSystem  windowmode is 1
+09-13 19:57:41.157  7107  7107 D DecorView[]: updateDecorCaptionStatus displayWindowDecor is false
+09-13 19:57:41.162  7107  7107 W Looper  : PerfMonitor looperActivity : package=com.ali.pro/.activity.LoginActivity time=0ms latency=424ms running=1ms  procState=-1  historyMsgCount=5 (msgIndex=2 wall=416ms seq=122 running=312ms runnable=28ms io=30ms h=android.app.ActivityThread$H w=159) (msgIndex=5 wall=416ms seq=122 running=312ms runnable=28ms io=30ms h=android.app.ActivityThread$H w=159)
+09-13 19:57:41.162  7107  7107 I Choreographer: Skipped 48 frames!  The application may be doing too much work on its main thread.
+09-13 19:57:41.163  7107  7107 D DecorView[]: getWindowModeFromSystem  windowmode is 1
+09-13 19:57:41.163  7107  7107 D DecorView[]: updateDecorCaptionStatus displayWindowDecor is false
+09-13 19:57:41.364  7107  7107 W Looper  : PerfMonitor doFrame : time=201ms vsyncFrame=0 latency=407ms procState=-1 historyMsgCount=2 (msgIndex=1 wall=201ms seq=124 running=117ms runnable=7ms io=1ms late=407ms h=android.view.Choreographer$FrameHandler c=android.view.Choreographer$FrameDisplayEventReceiver)
+09-13 19:57:41.417  7107  7107 D DecorView[]: onWindowFocusChanged hasWindowFocus true
+09-13 19:57:41.464  7107  7107 D DecorView[]: getWindowModeFromSystem  windowmode is 1
+09-13 19:57:41.464  7107  7107 D DecorView[]: updateDecorCaptionStatus displayWindowDecor is false
+09-13 19:57:42.029  7107  7107 D IS_CTS_MODE: false
+09-13 19:57:42.029  7107  7107 D MULTI_WINDOW_SWITCH_ENABLED: false
+09-13 19:57:42.183  7107  7107 D DecorView[]: onWindowFocusChanged hasWindowFocus false
+09-13 19:57:42.221  7107  7107 D DecorView[]: getWindowModeFromSystem  windowmode is 1
+09-13 19:57:42.221  7107  7107 D DecorView[]: updateDecorCaptionStatus displayWindowDecor is false
+09-13 19:57:42.260  7107  7107 D DecorView[]: onWindowFocusChanged hasWindowFocus true
+09-13 19:57:46.279  7107  7116 W com.ali.pro: Cleared Reference was only reachable from finalizer (only reported once)
+09-13 19:57:48.590  7107  7122 I LogSender: Disconnecting from log receiver...
+09-13 19:57:48.617  7107  7107 D LogSender: [LogSenderService] [onDestroy]
+09-13 19:57:48.617  7107  7107 D LogSender: Not bound to AndroidIDE. Ignored.
+09-13 19:57:49.655  7107  7107 D CompatibilityChangeReporter: Compat change id reported: 147798919; UID 10415; state: DISABLED
+09-13 19:57:49.734  7107  7107 D IS_CTS_MODE: false
+09-13 19:57:49.734  7107  7107 D MULTI_WINDOW_SWITCH_ENABLED: false
+09-13 19:57:49.735  7107  7107 D DecorView[]: getWindowModeFromSystem  windowmode is 1
+09-13 19:57:49.860  7107  7450 D Volley  : [3449] NetworkUtility.logSlowRequests: HTTP response for request=<[ ] https://modkey.space/public/bypasses/stormydm.json 0x8cc813f5 NORMAL 1> [lifetime=8734], [size=0], [rc=404], [retryCount=0]
+09-13 19:57:49.860  7107  7450 E Volley  : [3449] NetworkUtility.shouldRetryException: Unexpected response code 404 for https://modkey.space/public/bypasses/stormydm.json
+09-13 19:57:50.176  7107  7107 D initMenu2: Инициализация началась
+09-13 19:57:50.176  7107  7107 D initMenu2: Информация об устройстве: Xiaomi M2007J20CG - Android 12
+09-13 19:57:50.184  7107  7107 D KernelVersion: System Property os.version: 4.14.190-perf-gc58615f0c505
+09-13 19:57:50.184  7107  7107 D MainActivity: Kernel version: 4.14.190-perf-gc58615f0c505
+09-13 19:57:50.185  7107  7107 W System.err: java.io.FileNotFoundException: socs64
+09-13 19:57:50.186  7107  7107 W System.err: 	at android.content.res.AssetManager.nativeOpenAsset(Native Method)
+09-13 19:57:50.186  7107  7107 W System.err: 	at android.content.res.AssetManager.open(AssetManager.java:896)
+09-13 19:57:50.186  7107  7107 W System.err: 	at android.content.res.AssetManager.open(AssetManager.java:873)
+09-13 19:57:50.186  7107  7107 W System.err: 	at com.ali.pro.activity.MainActivity.MoveAssets(MainActivity.java:1013)
+09-13 19:57:50.186  7107  7107 W System.err: 	at com.ali.pro.activity.MainActivity.Loadssets(MainActivity.java:995)
+09-13 19:57:50.186  7107  7107 W System.err: 	at com.ali.pro.activity.MainActivity.onCreate(MainActivity.java:242)
+09-13 19:57:50.186  7107  7107 W System.err: 	at android.app.Activity.performCreate(Activity.java:8163)
+09-13 19:57:50.186  7107  7107 W System.err: 	at android.app.Activity.performCreate(Activity.java:8130)
+09-13 19:57:50.186  7107  7107 W System.err: 	at android.app.Instrumentation.callActivityOnCreate(Instrumentation.java:1330)
+09-13 19:57:50.186  7107  7107 W System.err: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:3744)
+09-13 19:57:50.186  7107  7107 W System.err: 	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:3938)
+09-13 19:57:50.186  7107  7107 W System.err: 	at android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:103)
+09-13 19:57:50.186  7107  7107 W System.err: 	at android.app.servertransaction.TransactionExecutor.executeCallbacks(TransactionExecutor.java:135)
+09-13 19:57:50.186  7107  7107 W System.err: 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:95)
+09-13 19:57:50.186  7107  7107 W System.err: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2291)
+09-13 19:57:50.186  7107  7107 W System.err: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+09-13 19:57:50.186  7107  7107 W System.err: 	at android.os.Looper.loopOnce(Looper.java:210)
+09-13 19:57:50.186  7107  7107 W System.err: 	at android.os.Looper.loop(Looper.java:299)
+09-13 19:57:50.186  7107  7107 W System.err: 	at android.app.ActivityThread.main(ActivityThread.java:8319)
+09-13 19:57:50.186  7107  7107 W System.err: 	at java.lang.reflect.Method.invoke(Native Method)
+09-13 19:57:50.186  7107  7107 W System.err: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:556)
+09-13 19:57:50.186  7107  7107 W System.err: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1038)
+09-13 19:57:50.186  7107  7107 W System.err: java.io.FileNotFoundException: socu64
+09-13 19:57:50.186  7107  7107 W System.err: 	at android.content.res.AssetManager.nativeOpenAsset(Native Method)
+09-13 19:57:50.186  7107  7107 W System.err: 	at android.content.res.AssetManager.open(AssetManager.java:896)
+09-13 19:57:50.186  7107  7107 W System.err: 	at android.content.res.AssetManager.open(AssetManager.java:873)
+09-13 19:57:50.186  7107  7107 W System.err: 	at com.ali.pro.activity.MainActivity.MoveAssets(MainActivity.java:1013)
+09-13 19:57:50.186  7107  7107 W System.err: 	at com.ali.pro.activity.MainActivity.Loadssets(MainActivity.java:996)
+09-13 19:57:50.186  7107  7107 W System.err: 	at com.ali.pro.activity.MainActivity.onCreate(MainActivity.java:242)
+09-13 19:57:50.186  7107  7107 W System.err: 	at android.app.Activity.performCreate(Activity.java:8163)
+09-13 19:57:50.186  7107  7107 W System.err: 	at android.app.Activity.performCreate(Activity.java:8130)
+09-13 19:57:50.186  7107  7107 W System.err: 	at android.app.Instrumentation.callActivityOnCreate(Instrumentation.java:1330)
+09-13 19:57:50.186  7107  7107 W System.err: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:3744)
+09-13 19:57:50.186  7107  7107 W System.err: 	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:3938)
+09-13 19:57:50.186  7107  7107 W System.err: 	at android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:103)
+09-13 19:57:50.186  7107  7107 W System.err: 	at android.app.servertransaction.TransactionExecutor.executeCallbacks(TransactionExecutor.java:135)
+09-13 19:57:50.186  7107  7107 W System.err: 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:95)
+09-13 19:57:50.187  7107  7107 W System.err: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2291)
+09-13 19:57:50.187  7107  7107 W System.err: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+09-13 19:57:50.187  7107  7107 W System.err: 	at android.os.Looper.loopOnce(Looper.java:210)
+09-13 19:57:50.187  7107  7107 W System.err: 	at android.os.Looper.loop(Looper.java:299)
+09-13 19:57:50.187  7107  7107 W System.err: 	at android.app.ActivityThread.main(ActivityThread.java:8319)
+09-13 19:57:50.187  7107  7107 W System.err: 	at java.lang.reflect.Method.invoke(Native Method)
+09-13 19:57:50.187  7107  7107 W System.err: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:556)
+09-13 19:57:50.187  7107  7107 W System.err: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1038)
+09-13 19:57:50.187  7107  7107 W System.err: java.io.FileNotFoundException: socs32
+09-13 19:57:50.188  7107  7107 W System.err: 	at android.content.res.AssetManager.nativeOpenAsset(Native Method)
+09-13 19:57:50.188  7107  7107 W System.err: 	at android.content.res.AssetManager.open(AssetManager.java:896)
+09-13 19:57:50.188  7107  7107 W System.err: 	at android.content.res.AssetManager.open(AssetManager.java:873)
+09-13 19:57:50.188  7107  7107 W System.err: 	at com.ali.pro.activity.MainActivity.MoveAssets(MainActivity.java:1013)
+09-13 19:57:50.188  7107  7107 W System.err: 	at com.ali.pro.activity.MainActivity.Loadssets(MainActivity.java:997)
+09-13 19:57:50.188  7107  7107 W System.err: 	at com.ali.pro.activity.MainActivity.onCreate(MainActivity.java:242)
+09-13 19:57:50.188  7107  7107 W System.err: 	at android.app.Activity.performCreate(Activity.java:8163)
+09-13 19:57:50.188  7107  7107 W System.err: 	at android.app.Activity.performCreate(Activity.java:8130)
+09-13 19:57:50.188  7107  7107 W System.err: 	at android.app.Instrumentation.callActivityOnCreate(Instrumentation.java:1330)
+09-13 19:57:50.188  7107  7107 W System.err: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:3744)
+09-13 19:57:50.188  7107  7107 W System.err: 	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:3938)
+09-13 19:57:50.188  7107  7107 W System.err: 	at android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:103)
+09-13 19:57:50.188  7107  7107 W System.err: 	at android.app.servertransaction.TransactionExecutor.executeCallbacks(TransactionExecutor.java:135)
+09-13 19:57:50.188  7107  7107 W System.err: 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:95)
+09-13 19:57:50.188  7107  7107 W System.err: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2291)
+09-13 19:57:50.188  7107  7107 W System.err: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+09-13 19:57:50.188  7107  7107 W System.err: 	at android.os.Looper.loopOnce(Looper.java:210)
+09-13 19:57:50.188  7107  7107 W System.err: 	at android.os.Looper.loop(Looper.java:299)
+09-13 19:57:50.188  7107  7107 W System.err: 	at android.app.ActivityThread.main(ActivityThread.java:8319)
+09-13 19:57:50.188  7107  7107 W System.err: 	at java.lang.reflect.Method.invoke(Native Method)
+09-13 19:57:50.188  7107  7107 W System.err: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:556)
+09-13 19:57:50.188  7107  7107 W System.err: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1038)
+09-13 19:57:50.188  7107  7107 W System.err: java.io.FileNotFoundException: socu32
+09-13 19:57:50.189  7107  7107 W System.err: 	at android.content.res.AssetManager.nativeOpenAsset(Native Method)
+09-13 19:57:50.189  7107  7107 W System.err: 	at android.content.res.AssetManager.open(AssetManager.java:896)
+09-13 19:57:50.189  7107  7107 W System.err: 	at android.content.res.AssetManager.open(AssetManager.java:873)
+09-13 19:57:50.189  7107  7107 W System.err: 	at com.ali.pro.activity.MainActivity.MoveAssets(MainActivity.java:1013)
+09-13 19:57:50.189  7107  7107 W System.err: 	at com.ali.pro.activity.MainActivity.Loadssets(MainActivity.java:998)
+09-13 19:57:50.189  7107  7107 W System.err: 	at com.ali.pro.activity.MainActivity.onCreate(MainActivity.java:242)
+09-13 19:57:50.189  7107  7107 W System.err: 	at android.app.Activity.performCreate(Activity.java:8163)
+09-13 19:57:50.189  7107  7107 W System.err: 	at android.app.Activity.performCreate(Activity.java:8130)
+09-13 19:57:50.189  7107  7107 W System.err: 	at android.app.Instrumentation.callActivityOnCreate(Instrumentation.java:1330)
+09-13 19:57:50.189  7107  7107 W System.err: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:3744)
+09-13 19:57:50.189  7107  7107 W System.err: 	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:3938)
+09-13 19:57:50.189  7107  7107 W System.err: 	at android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:103)
+09-13 19:57:50.189  7107  7107 W System.err: 	at android.app.servertransaction.TransactionExecutor.executeCallbacks(TransactionExecutor.java:135)
+09-13 19:57:50.189  7107  7107 W System.err: 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:95)
+09-13 19:57:50.189  7107  7107 W System.err: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2291)
+09-13 19:57:50.189  7107  7107 W System.err: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+09-13 19:57:50.189  7107  7107 W System.err: 	at android.os.Looper.loopOnce(Looper.java:210)
+09-13 19:57:50.189  7107  7107 W System.err: 	at android.os.Looper.loop(Looper.java:299)
+09-13 19:57:50.189  7107  7107 W System.err: 	at android.app.ActivityThread.main(ActivityThread.java:8319)
+09-13 19:57:50.189  7107  7107 W System.err: 	at java.lang.reflect.Method.invoke(Native Method)
+09-13 19:57:50.189  7107  7107 W System.err: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:556)
+09-13 19:57:50.189  7107  7107 W System.err: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1038)
+09-13 19:57:50.189  7107  7107 W System.err: java.io.FileNotFoundException: TW
+09-13 19:57:50.189  7107  7107 W System.err: 	at android.content.res.AssetManager.nativeOpenAsset(Native Method)
+09-13 19:57:50.189  7107  7107 W System.err: 	at android.content.res.AssetManager.open(AssetManager.java:896)
+09-13 19:57:50.189  7107  7107 W System.err: 	at android.content.res.AssetManager.open(AssetManager.java:873)
+09-13 19:57:50.189  7107  7107 W System.err: 	at com.ali.pro.activity.MainActivity.MoveAssets(MainActivity.java:1013)
+09-13 19:57:50.189  7107  7107 W System.err: 	at com.ali.pro.activity.MainActivity.Loadssets(MainActivity.java:999)
+09-13 19:57:50.189  7107  7107 W System.err: 	at com.ali.pro.activity.MainActivity.onCreate(MainActivity.java:242)
+09-13 19:57:50.189  7107  7107 W System.err: 	at android.app.Activity.performCreate(Activity.java:8163)
+09-13 19:57:50.189  7107  7107 W System.err: 	at android.app.Activity.performCreate(Activity.java:8130)
+09-13 19:57:50.189  7107  7107 W System.err: 	at android.app.Instrumentation.callActivityOnCreate(Instrumentation.java:1330)
+09-13 19:57:50.189  7107  7107 W System.err: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:3744)
+09-13 19:57:50.189  7107  7107 W System.err: 	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:3938)
+09-13 19:57:50.189  7107  7107 W System.err: 	at android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:103)
+09-13 19:57:50.189  7107  7107 W System.err: 	at android.app.servertransaction.TransactionExecutor.executeCallbacks(TransactionExecutor.java:135)
+09-13 19:57:50.189  7107  7107 W System.err: 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:95)
+09-13 19:57:50.189  7107  7107 W System.err: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2291)
+09-13 19:57:50.189  7107  7107 W System.err: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+09-13 19:57:50.189  7107  7107 W System.err: 	at android.os.Looper.loopOnce(Looper.java:210)
+09-13 19:57:50.189  7107  7107 W System.err: 	at android.os.Looper.loop(Looper.java:299)
+09-13 19:57:50.189  7107  7107 W System.err: 	at android.app.ActivityThread.main(ActivityThread.java:8319)
+09-13 19:57:50.189  7107  7107 W System.err: 	at java.lang.reflect.Method.invoke(Native Method)
+09-13 19:57:50.189  7107  7107 W System.err: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:556)
+09-13 19:57:50.189  7107  7107 W System.err: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1038)
+09-13 19:57:50.190  7107  7107 W System.err: java.io.FileNotFoundException: VNG
+09-13 19:57:50.190  7107  7107 W System.err: 	at android.content.res.AssetManager.nativeOpenAsset(Native Method)
+09-13 19:57:50.190  7107  7107 W System.err: 	at android.content.res.AssetManager.open(AssetManager.java:896)
+09-13 19:57:50.190  7107  7107 W System.err: 	at android.content.res.AssetManager.open(AssetManager.java:873)
+09-13 19:57:50.190  7107  7107 W System.err: 	at com.ali.pro.activity.MainActivity.MoveAssets(MainActivity.java:1013)
+09-13 19:57:50.190  7107  7107 W System.err: 	at com.ali.pro.activity.MainActivity.Loadssets(MainActivity.java:1000)
+09-13 19:57:50.190  7107  7107 W System.err: 	at com.ali.pro.activity.MainActivity.onCreate(MainActivity.java:242)
+09-13 19:57:50.190  7107  7107 W System.err: 	at android.app.Activity.performCreate(Activity.java:8163)
+09-13 19:57:50.190  7107  7107 W System.err: 	at android.app.Activity.performCreate(Activity.java:8130)
+09-13 19:57:50.190  7107  7107 W System.err: 	at android.app.Instrumentation.callActivityOnCreate(Instrumentation.java:1330)
+09-13 19:57:50.190  7107  7107 W System.err: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:3744)
+09-13 19:57:50.190  7107  7107 W System.err: 	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:3938)
+09-13 19:57:50.190  7107  7107 W System.err: 	at android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:103)
+09-13 19:57:50.190  7107  7107 W System.err: 	at android.app.servertransaction.TransactionExecutor.executeCallbacks(TransactionExecutor.java:135)
+09-13 19:57:50.190  7107  7107 W System.err: 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:95)
+09-13 19:57:50.190  7107  7107 W System.err: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2291)
+09-13 19:57:50.190  7107  7107 W System.err: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+09-13 19:57:50.190  7107  7107 W System.err: 	at android.os.Looper.loopOnce(Looper.java:210)
+09-13 19:57:50.190  7107  7107 W System.err: 	at android.os.Looper.loop(Looper.java:299)
+09-13 19:57:50.190  7107  7107 W System.err: 	at android.app.ActivityThread.main(ActivityThread.java:8319)
+09-13 19:57:50.190  7107  7107 W System.err: 	at java.lang.reflect.Method.invoke(Native Method)
+09-13 19:57:50.190  7107  7107 W System.err: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:556)
+09-13 19:57:50.190  7107  7107 W System.err: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1038)
+09-13 19:57:50.190  7107  7107 W System.err: java.io.FileNotFoundException: kernels64
+09-13 19:57:50.190  7107  7107 W System.err: 	at android.content.res.AssetManager.nativeOpenAsset(Native Method)
+09-13 19:57:50.190  7107  7107 W System.err: 	at android.content.res.AssetManager.open(AssetManager.java:896)
+09-13 19:57:50.190  7107  7107 W System.err: 	at android.content.res.AssetManager.open(AssetManager.java:873)
+09-13 19:57:50.190  7107  7107 W System.err: 	at com.ali.pro.activity.MainActivity.MoveAssets(MainActivity.java:1013)
+09-13 19:57:50.190  7107  7107 W System.err: 	at com.ali.pro.activity.MainActivity.Loadssets(MainActivity.java:1001)
+09-13 19:57:50.190  7107  7107 W System.err: 	at com.ali.pro.activity.MainActivity.onCreate(MainActivity.java:242)
+09-13 19:57:50.190  7107  7107 W System.err: 	at android.app.Activity.performCreate(Activity.java:8163)
+09-13 19:57:50.190  7107  7107 W System.err: 	at android.app.Activity.performCreate(Activity.java:8130)
+09-13 19:57:50.190  7107  7107 W System.err: 	at android.app.Instrumentation.callActivityOnCreate(Instrumentation.java:1330)
+09-13 19:57:50.190  7107  7107 W System.err: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:3744)
+09-13 19:57:50.190  7107  7107 W System.err: 	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:3938)
+09-13 19:57:50.190  7107  7107 W System.err: 	at android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:103)
+09-13 19:57:50.190  7107  7107 W System.err: 	at android.app.servertransaction.TransactionExecutor.executeCallbacks(TransactionExecutor.java:135)
+09-13 19:57:50.190  7107  7107 W System.err: 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:95)
+09-13 19:57:50.190  7107  7107 W System.err: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2291)
+09-13 19:57:50.191  7107  7107 W System.err: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+09-13 19:57:50.191  7107  7107 W System.err: 	at android.os.Looper.loopOnce(Looper.java:210)
+09-13 19:57:50.191  7107  7107 W System.err: 	at android.os.Looper.loop(Looper.java:299)
+09-13 19:57:50.191  7107  7107 W System.err: 	at android.app.ActivityThread.main(ActivityThread.java:8319)
+09-13 19:57:50.191  7107  7107 W System.err: 	at java.lang.reflect.Method.invoke(Native Method)
+09-13 19:57:50.191  7107  7107 W System.err: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:556)
+09-13 19:57:50.191  7107  7107 W System.err: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1038)
+09-13 19:57:50.191  7107  7107 I FLog    : Root not granted
+09-13 19:57:50.194  7107  7107 I Utils   : com.ali.pro reflect app success.
+09-13 19:57:50.201  7107  7107 D initMenu2: Кнопка обновления ресурсов нажата
+09-13 19:57:50.201  7107  7107 D initMenu2: Запуск загрузки ресурсов
+09-13 19:57:50.228  7107  7107 D IS_CTS_MODE: false
+09-13 19:57:50.228  7107  7107 D MULTI_WINDOW_SWITCH_ENABLED: false
+09-13 19:57:50.261  7107  7107 D initMenu2: Удаление файла
+09-13 19:57:50.279  7107  7107 D DecorView[]: getWindowModeFromSystem  windowmode is 1
+09-13 19:57:50.279  7107  7107 D DecorView[]: updateDecorCaptionStatus displayWindowDecor is false
+09-13 19:57:50.283  7107  7107 W Looper  : PerfMonitor looperActivity : package=com.ali.pro/.activity.MainActivity time=0ms latency=576ms running=0ms  procState=-1  historyMsgCount=120 (msgIndex=120 wall=559ms seq=1159 running=462ms runnable=16ms io=13ms late=17ms h=android.app.ActivityThread$H w=159)
+09-13 19:57:50.283  7107  7107 D DecorView[]: onWindowFocusChanged hasWindowFocus false
+09-13 19:57:50.298  7107  7107 I Choreographer: Skipped 69 frames!  The application may be doing too much work on its main thread.
+09-13 19:57:50.438  7107  7123 I OpenGLRenderer: Davey! duration=705ms; Flags=1, FrameTimelineVsyncId=66395258, IntendedVsync=433303355535945, Vsync=433303930535922, InputEventId=0, HandleInputStart=433303931135017, AnimationStart=433303931136996, PerformTraversalsStart=433303931157204, DrawStart=433304058133558, FrameDeadline=433303371202611, FrameInterval=433303931051631, FrameStartTime=8333333, SyncQueued=433304058850433, SyncStart=433304058973298, IssueDrawCommandsStart=433304059134183, SwapBuffers=433304060257204, FrameCompleted=433304061343506, DequeueBufferDuration=11771, QueueBufferDuration=522135, GpuCompleted=433304061343506, SwapBuffersCompleted=433304061045902, DisplayPresentTime=0, 
+09-13 19:57:50.562  7107  7107 W Looper  : PerfMonitor doFrame : time=264ms vsyncFrame=0 latency=576ms procState=-1 historyMsgCount=8 (msgIndex=1 wall=264ms seq=1163 running=184ms runnable=20ms io=6ms late=576ms h=android.view.Choreographer$FrameHandler c=android.view.Choreographer$FrameDisplayEventReceiver) (msgIndex=5 wall=559ms seq=1159 running=462ms runnable=16ms io=13ms h=android.app.ActivityThread$H w=159)
+09-13 19:57:50.563  7107  7107 W System.err: com.android.volley.ClientError
+09-13 19:57:50.563  7107  7107 W System.err: 	at com.android.volley.toolbox.NetworkUtility.shouldRetryException(NetworkUtility.java:193)
+09-13 19:57:50.563  7107  7107 W System.err: 	at com.android.volley.toolbox.BasicNetwork.performRequest(BasicNetwork.java:145)
+09-13 19:57:50.563  7107  7107 W System.err: 	at com.android.volley.NetworkDispatcher.processRequest(NetworkDispatcher.java:132)
+09-13 19:57:50.563  7107  7107 W System.err: 	at com.android.volley.NetworkDispatcher.processRequest(NetworkDispatcher.java:111)
+09-13 19:57:50.563  7107  7107 W System.err: 	at com.android.volley.NetworkDispatcher.run(NetworkDispatcher.java:90)
+09-13 19:57:50.567  7107  7123 I OpenGLRenderer: Davey! duration=838ms; Flags=1, FrameTimelineVsyncId=66395258, IntendedVsync=433303355535945, Vsync=433303930535922, InputEventId=0, HandleInputStart=433303931135017, AnimationStart=433303931136996, PerformTraversalsStart=433303931157204, DrawStart=433304117530225, FrameDeadline=433303371202611, FrameInterval=433303931051631, FrameStartTime=8333333, SyncQueued=433304162802829, SyncStart=433304162900225, IssueDrawCommandsStart=433304163219235, SwapBuffers=433304192519912, FrameCompleted=433304194051319, DequeueBufferDuration=14792, QueueBufferDuration=917812, GpuCompleted=433304194051319, SwapBuffersCompleted=433304194051319, DisplayPresentTime=0, 
+09-13 19:57:50.568  7107  7107 I Choreographer: Skipped 31 frames!  The application may be doing too much work on its main thread.
+09-13 19:57:50.623  7107  7107 D DecorView[]: onWindowFocusChanged hasWindowFocus true
+09-13 19:58:04.221  7107  7107 D DecorView[]: onWindowFocusChanged hasWindowFocus false
+09-13 19:58:22.189  7107  8433 D AppScoutStateMachine: 7107-ScoutStateMachinecreated
+09-13 19:58:22.499  7107  7107 D DecorView[]: onWindowFocusChanged hasWindowFocus true
+09-13 19:58:26.306  7107  7107 D MIUIInput: [KeyEvent] ViewRootImpl windowName 'com.ali.pro/com.ali.pro.activity.MainActivity', KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_VOLUME_DOWN, scanCode=114, metaState=0, flags=0x8, repeatCount=0, eventTime=433339782, downTime=433339782, deviceId=4, source=0x101, displayId=-1 }, phoneEventTime=19:58:26.149
+09-13 19:58:26.318  7107  7107 D MIUIInput: [KeyEvent] ViewRootImpl windowName 'com.ali.pro/com.ali.pro.activity.MainActivity', KeyEvent { action=ACTION_UP, keyCode=KEYCODE_VOLUME_DOWN, scanCode=114, metaState=0, flags=0x8, repeatCount=0, eventTime=433339919, downTime=433339782, deviceId=4, source=0x101, displayId=-1 }, phoneEventTime=19:58:26.286
+09-13 19:58:26.633  7107  7107 D MIUIInput: [KeyEvent] ViewRootImpl windowName 'com.ali.pro/com.ali.pro.activity.MainActivity', KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_VOLUME_DOWN, scanCode=114, metaState=0, flags=0x8, repeatCount=0, eventTime=433340113, downTime=433340113, deviceId=4, source=0x101, displayId=-1 }, phoneEventTime=19:58:26.480
+09-13 19:58:26.646  7107  7107 D MIUIInput: [KeyEvent] ViewRootImpl windowName 'com.ali.pro/com.ali.pro.activity.MainActivity', KeyEvent { action=ACTION_UP, keyCode=KEYCODE_VOLUME_DOWN, scanCode=114, metaState=0, flags=0x8, repeatCount=0, eventTime=433340276, downTime=433340113, deviceId=4, source=0x101, displayId=-1 }, phoneEventTime=19:58:26.643
+09-13 19:58:26.883  7107  7107 D MIUIInput: [KeyEvent] ViewRootImpl windowName 'com.ali.pro/com.ali.pro.activity.MainActivity', KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_VOLUME_DOWN, scanCode=114, metaState=0, flags=0x8, repeatCount=0, eventTime=433340362, downTime=433340362, deviceId=4, source=0x101, displayId=-1 }, phoneEventTime=19:58:26.729
+09-13 19:58:26.887  7107  7107 D MIUIInput: [KeyEvent] ViewRootImpl windowName 'com.ali.pro/com.ali.pro.activity.MainActivity', KeyEvent { action=ACTION_UP, keyCode=KEYCODE_VOLUME_DOWN, scanCode=114, metaState=0, flags=0x8, repeatCount=0, eventTime=433340499, downTime=433340362, deviceId=4, source=0x101, displayId=-1 }, phoneEventTime=19:58:26.866
+09-13 19:58:27.388  7107  7107 D MIUIInput: [KeyEvent] ViewRootImpl windowName 'com.ali.pro/com.ali.pro.activity.MainActivity', KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_VOLUME_DOWN, scanCode=114, metaState=0, flags=0x8, repeatCount=0, eventTime=433340868, downTime=433340868, deviceId=4, source=0x101, displayId=-1 }, phoneEventTime=19:58:27.235
+09-13 19:58:27.391  7107  7107 D MIUIInput: [KeyEvent] ViewRootImpl windowName 'com.ali.pro/com.ali.pro.activity.MainActivity', KeyEvent { action=ACTION_UP, keyCode=KEYCODE_VOLUME_DOWN, scanCode=114, metaState=0, flags=0x8, repeatCount=0, eventTime=433341016, downTime=433340868, deviceId=4, source=0x101, displayId=-1 }, phoneEventTime=19:58:27.383
+09-13 19:58:29.421  7107  7107 D MIUIInput: [KeyEvent] ViewRootImpl windowName 'com.ali.pro/com.ali.pro.activity.MainActivity', KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_VOLUME_UP, scanCode=115, metaState=0, flags=0x8, repeatCount=0, eventTime=433342900, downTime=433342900, deviceId=2, source=0x101, displayId=-1 }, phoneEventTime=19:58:29.267
+09-13 19:58:29.427  7107  7107 D MIUIInput: [KeyEvent] ViewRootImpl windowName 'com.ali.pro/com.ali.pro.activity.MainActivity', KeyEvent { action=ACTION_UP, keyCode=KEYCODE_VOLUME_UP, scanCode=115, metaState=0, flags=0x8, repeatCount=0, eventTime=433343030, downTime=433342900, deviceId=2, source=0x101, displayId=-1 }, phoneEventTime=19:58:29.398
+09-13 19:58:31.110  7107  7158 W RenderInspector: QueueBuffer time out on com.ali.pro/com.ali.pro.activity.MainActivity, count=1, avg=12 ms, max=12 ms.
+09-13 19:58:36.149  7107  7158 W RenderInspector: DequeueBuffer time out on com.ali.pro/com.ali.pro.activity.MainActivity, count=1, avg=16 ms, max=16 ms.
+09-13 19:58:50.291  7107  7158 W RenderInspector: DequeueBuffer time out on com.ali.pro/com.ali.pro.activity.MainActivity, count=1, avg=13 ms, max=13 ms.
+09-13 19:59:44.320  7107  7107 D DecorView[]: onWindowFocusChanged hasWindowFocus false
+09-13 19:59:47.005  7107  7107 D DecorView[]: onWindowFocusChanged hasWindowFocus true
+09-13 19:59:48.869  7107  7107 D DecorView[]: onWindowFocusChanged hasWindowFocus false
+09-13 19:59:49.861  7107  7107 D DecorView[]: onWindowFocusChanged hasWindowFocus true
+09-13 19:59:50.219  7107  7107 D DecorView[]: onWindowFocusChanged hasWindowFocus false
